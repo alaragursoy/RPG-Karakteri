@@ -44,7 +44,16 @@ export default function App() {
     */
 
   /* ️⬇️️ ------------------ Kodunuzu aşağıya yazın -----------------️️ ⬇️️ */
+const [characterData,setCharacterData]=useState({
+  hat:true,
+  shield:true,
+  weapon:"sword",
+  name:namesList[7],
+  attackOptions:attackOptionsList.slice(0,6),
+  stats:{hp:90,mp:80,strength:70 }
 
+
+})
   /* ------------------------------------------------------------------
 
   
